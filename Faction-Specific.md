@@ -59,7 +59,7 @@ Used for showing the industry stored, alongside the industry storage capacity. T
 * 560 industry
 # Population
 ### Bonuses
-* +2 indsutry on Fertile
+* +2 industry on Fertile
 * +1 FIDS on Terran
 * +2 Approval on Terran
 ### Population Collection
