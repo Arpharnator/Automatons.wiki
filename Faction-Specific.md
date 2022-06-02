@@ -52,5 +52,5 @@ Used for showing the industry stored, alongside the industry storage capacity. T
 * +2% Industry Storage on Systems Orbited By Ship
 * Can only be installed on Carrier ships
 ### Megascale Orbital Platforms
-* +1% FIDS on Systems Orbited By Ship
+* +1% FIDS on Systems Orbited By Ship (Max 20%)
 * Can only be installed on Carrier, Behemoth or Juggernaut ships
