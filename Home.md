@@ -15,3 +15,5 @@ Hellgourds also makes a comeback in this mod, youll be seeing it on the Automato
 The Automatons bonus give extra FIDS and approval on Terran planets, as well as a bit of extra industry on Fertile planets.
 
 The "Anarchist" trait is given to the Automatons, a throwback to the faction in ES. Same for "Crowded Planets", "Optimistic", and to a lesser extent "Optimal Defense".
+
+What does this mean for the faction I'm playing ? If you want to know more about specifics, then go to the [Strategy](https://github.com/Arpharnator/Automatons/wiki/Strategy)page. If you want to see the list of everything that's been added, go to r
